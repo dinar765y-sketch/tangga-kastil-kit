@@ -1,0 +1,28 @@
+name: Unpack kit (list only)
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  list:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: List zip contents
+        run: |
+          ls -lah
+          echo "--- unzip -l ---"
+          unzip -l tangga-kastil-kit.zip
+          echo "--- unzip to tmp ---"
+          mkdir -p /tmp/kit
+          unzip -o tangga-kastil-kit.zip -d /tmp/kit
+          echo "--- tree /tmp/kit ---"
+          find /tmp/kit -type f | sort
+          echo "--- sizes ---"
+          du -ah /tmp/kit | sort -h | tail -n 100
+          echo "--- workflow yml files ---"
+          find /tmp/kit -name '*.yml' -o -name '*.yaml' | sort
+          for f in $(find /tmp/kit -name '*.yml' -o -name '*.yaml' | sort); do echo "===== $f ====="; cat "$f"; echo; done
