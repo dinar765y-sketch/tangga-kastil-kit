@@ -1,0 +1,46 @@
+name: Unpack kit
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  unpack:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Unzip kit
+        run: |
+          ls -la
+          unzip -o tangga-kastil-kit.zip
+          rm -f tangga-kastil-kit.zip
+          if [ ! -f package.json ]; then
+            TOP=$(find . -maxdepth 2 -name package.json -not -path './node_modules/*' | head -n 1)
+            if [ -n "$TOP" ]; then
+              DIR=$(dirname "$TOP")
+              echo "Moving contents of $DIR to repo root"
+              shopt -s dotglob
+              mv "$DIR"/* .
+              rmdir "$DIR" || true
+            fi
+          fi
+          ls -la
+          find . -maxdepth 3 -type d | sort
+      - name: Copy render workflow to workflows-copy
+        run: |
+          mkdir -p workflows-copy
+          cp -v .github/workflows/* workflows-copy/ || true
+          ls -la workflows-copy/
+      - name: Commit unpacked files
+        run: |
+          git config user.name "dinar765y-sketch"
+          git config user.email "dinar765y-sketch@users.noreply.github.com"
+          git add -A
+          git status
+          git reset -- .github/workflows/ || true
+          git checkout -- .github/workflows/ 2>/dev/null || true
+          git status
+          git commit -m "Unpack tangga-kastil-kit.zip" || echo "nothing to commit"
+          git push
