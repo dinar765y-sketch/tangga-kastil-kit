@@ -1,0 +1,19 @@
+[label] Harga di rak delapan belas ribu,
+[pos] harga di kasir dua puluh empat ribu,
+[rina] tapi Bu Rina cuma bayar delapan belas ribu.
+[queue] Antrean di belakangnya langsung memanjang.
+[bapak] "Bu, cepetan dong!" kata bapak berjaket hijau.
+[anak] "Cuma beda enam ribu, udah bayar aja!" kata anak muda di belakangnya.
+[kasir] Kasirnya mulai keringetan. "Bu, yang benar harga sistem kami."
+[retype] Kasir mengetik ulang. Hasilnya tetap sama: dua puluh empat ribu.
+[point] Bu Rina menunjuk label di rak. Tulisannya jelas. Hitam di atas kuning.
+[finger] Dia tidak marah. Dia cuma mengangkat satu jari. "Tolong panggil manajernya."
+[sigh] Semua orang menghela napas. Satu orang melirik jam. Yang lain geleng-geleng.
+[manager] Manajer datang. Dia lihat label rak, lalu layar kasir. Wajahnya berubah.
+[pusat] "Harga pusat naik pagi tadi. Label rak belum diganti."
+[bukan] Itu bukan penipuan. Cuma telat ganti label.
+[aturan] Tapi aturannya jelas: kalau harga di rak dan di kasir beda, yang berlaku harga terendah.
+[tiga] Satu barang selisih. Lalu dua. Lalu tiga.
+[pulang] Bu Rina pulang dengan uang dua puluh ribu rupiah di dompetnya.
+[diam] Orang-orang yang tadi menggerutu mendadak diam.
+[struk] Bapak berjaket hijau pelan-pelan membuka struknya.

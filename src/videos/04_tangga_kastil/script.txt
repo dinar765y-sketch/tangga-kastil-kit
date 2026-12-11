@@ -1,0 +1,16 @@
+[hook] Kalau kamu menyerang kastil ini dari tangga, kamu sudah kalah sebelum pedangmu terhunus.
+[tangga] Begitu kata pemandu wisata: tangga batunya sempit dan berputar ke kanan.
+[serbuan] Bayangkan tiga ratus prajurit menyerbu menara ini saat fajar, dan hanya sebelas yang sampai ke atas.
+[selamat] "Kenapa tangganya dibuat seperti ini?" tanya prajurit yang selamat.
+[nah] Nah, jadi begini — kata mereka.
+[diagram] Tangga ini berputar searah jarum jam saat kamu naik.
+[tangan] Tangan kananmu — tangan pedangmu — selalu terjepit di tiang tengah.
+[ayunan] Setiap ayunanmu mentok duluan ke batu, sebelum sampai ke musuh.
+[pembela] Sementara pembela yang turun dari atas, tangan kanannya bebas di sisi luar.
+[tusuk] Ia bisa mengayun penuh, sementara kamu hanya bisa menusuk lurus dengan tangan kiri.
+[papan] Kedengarannya masuk akal. Tapi para ahli bilang tidak ada bukti abad pertengahan untuk itu.
+[buku] Teori pedang ini baru muncul tahun 1902, dari pemain anggar bernama Theodore Cook.
+[survei] Survei kastil Inggris dan Wales menemukan sekitar tiga puluh persen tangganya justru berputar ke kiri. Tangga itu memang lebih sering searah jarum jam — tapi mungkin karena kebiasaan tukang batu, bukan rencana perang.
+[kidal] Dan kastil kidal itu? Itu legenda keluarga Kerr — cerita turun-temurun, bukan dokumen.
+[tanya] Jadi lain kali kamu melihat tangga berputar, tanyakan dulu: fakta, atau cerita pemandu?
+[akhir] Karena di abad pertengahan, bahkan anak tangga pun bisa jadi senjata.
